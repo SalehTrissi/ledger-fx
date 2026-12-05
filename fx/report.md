@@ -1,6 +1,6 @@
 # Exchange-rate snapshot
 
-Snapshot date: 2026-12-04. Generated at: 2026-12-04T15:10:51Z.
+Snapshot date: 2026-12-04. Generated at: 2026-12-05T15:50:24Z.
 
 ## Sources (in the order they are used)
 
