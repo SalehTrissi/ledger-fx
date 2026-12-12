@@ -1,813 +1,813 @@
 {
   "format": 1,
   "base": "USD",
-  "date": "2026-12-10",
-  "generated_at": "2026-12-11T23:47:50Z",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T22:33:26Z",
   "rates": {
     "AED": {
       "rate": "3.6725",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "AFN": {
-      "rate": "66.05883649",
+      "rate": "66.34835897",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "ALL": {
-      "rate": "82.52516626",
+      "rate": "83.08962344",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "AMD": {
-      "rate": "358.91049525",
+      "rate": "359.1497394",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "AOA": {
-      "rate": "916.94346595",
+      "rate": "925.05609282",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "ARS": {
-      "rate": "1627.99076418",
+      "rate": "1631.23707866",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "AUD": {
-      "rate": "1.52129273",
+      "rate": "1.53352159",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "AWG": {
       "rate": "1.79",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "AZN": {
-      "rate": "1.69999726",
+      "rate": "1.70100741",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "BAM": {
-      "rate": "1.80368619",
+      "rate": "1.8132323",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "BBD": {
       "rate": "2",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "BDT": {
-      "rate": "124.44832931",
+      "rate": "124.63868704",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "BHD": {
       "rate": "0.376",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "BIF": {
-      "rate": "3008.20926548",
+      "rate": "2999.0748291",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "BMD": {
       "rate": "1",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "BND": {
-      "rate": "1.29357327",
+      "rate": "1.29611021",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "BOB": {
-      "rate": "12.0645602",
+      "rate": "11.98876888",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "BRL": {
-      "rate": "5.72502967",
+      "rate": "5.74988433",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "BSD": {
       "rate": "1",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "BTN": {
-      "rate": "92.74908592",
+      "rate": "92.37173224",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "BWP": {
-      "rate": "14.23469813",
+      "rate": "14.4020519",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "BYN": {
-      "rate": "3.01925871",
+      "rate": "3.04025943",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "BZD": {
-      "rate": "2.00486716",
+      "rate": "2.01000214",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "CAD": {
-      "rate": "1.43223816",
+      "rate": "1.43796127",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "CDF": {
-      "rate": "2314.81377439",
+      "rate": "2268.36562402",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "CHF": {
-      "rate": "0.85947346",
+      "rate": "0.86266313",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "CLP": {
-      "rate": "1025.93118863",
+      "rate": "1022.80309706",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "CNY": {
-      "rate": "6.67405808",
+      "rate": "6.67880629",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "COP": {
-      "rate": "3528.98392184",
+      "rate": "3357.87603876",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "CRC": {
-      "rate": "443.05632875",
+      "rate": "443.36184465",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "CUP": {
-      "rate": "24.00873027",
+      "rate": "24.0801121",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "CVE": {
-      "rate": "101.69210833",
+      "rate": "102.23031947",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "CZK": {
-      "rate": "22.5791102",
+      "rate": "22.69557307",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "DJF": {
-      "rate": "178.00033453",
+      "rate": "178.30915492",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "DKK": {
-      "rate": "6.89271684",
+      "rate": "6.9309393",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "DOP": {
-      "rate": "61.69791381",
+      "rate": "61.87624616",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "DZD": {
-      "rate": "138.55090463",
+      "rate": "138.88229924",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "EGP": {
-      "rate": "54.24098753",
+      "rate": "54.26413344",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "ERN": {
       "rate": "15",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "ETB": {
-      "rate": "161.82022941",
+      "rate": "161.43948914",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "EUR": {
-      "rate": "0.92221011",
+      "rate": "0.92709095",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "FJD": {
-      "rate": "2.31183373",
+      "rate": "2.32017122",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "FKP": {
-      "rate": "0.76893934",
+      "rate": "0.77368779",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "GBP": {
-      "rate": "0.76893934",
+      "rate": "0.77368779",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "GEL": {
-      "rate": "2.58601615",
+      "rate": "2.58487046",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "GHS": {
-      "rate": "11.89966326",
+      "rate": "11.82342046",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "GIP": {
-      "rate": "0.76893934",
+      "rate": "0.77368779",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "GMD": {
-      "rate": "74.15444052",
+      "rate": "74.4883365",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "GNF": {
-      "rate": "8885.27135803",
+      "rate": "8898.51347192",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "GTQ": {
-      "rate": "7.65135986",
+      "rate": "7.65484581",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "GYD": {
-      "rate": "209.35866576",
+      "rate": "208.92932701",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "HKD": {
-      "rate": "7.8325266",
+      "rate": "7.82980468",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "HNL": {
-      "rate": "26.92124153",
+      "rate": "26.93123455",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "HTG": {
-      "rate": "131.10460175",
+      "rate": "131.88781978",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "HUF": {
-      "rate": "339.08204825",
+      "rate": "341.07386896",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "IDR": {
-      "rate": "18381.91885242",
+      "rate": "18403.87144738",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "ILS": {
-      "rate": "3.2909108",
+      "rate": "3.3099699",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "INR": {
-      "rate": "92.74908592",
+      "rate": "92.37173224",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "IQD": {
-      "rate": "1515.12471477",
+      "rate": "1513.16412408",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "IRR": {
-      "rate": "2006080.36738311",
+      "rate": "2008327.39424951",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "ISK": {
-      "rate": "126.12710328",
+      "rate": "126.86978122",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "JMD": {
-      "rate": "158.17723018",
+      "rate": "158.78391953",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "JOD": {
       "rate": "0.709",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "JPY": {
-      "rate": "161.23140379",
+      "rate": "161.35398355",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "KES": {
-      "rate": "130.10311057",
+      "rate": "130.16734469",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "KGS": {
-      "rate": "87.45921352",
+      "rate": "87.45970727",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "KHR": {
-      "rate": "4072.11795024",
+      "rate": "4071.48912941",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "KMF": {
-      "rate": "453.6976306",
+      "rate": "456.09885055",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "KPW": {
-      "rate": "901.06549043",
+      "rate": "900.04959814",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "KRW": {
-      "rate": "1322.58855009",
+      "rate": "1325.18698558",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "KWD": {
-      "rate": "0.31202665",
+      "rate": "0.31202602",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "KYD": {
-      "rate": "0.83146951",
+      "rate": "0.8280384",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "KZT": {
-      "rate": "467.00611466",
+      "rate": "470.20505796",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "LAK": {
-      "rate": "22611.13837008",
+      "rate": "22583.72942117",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "LBP": {
-      "rate": "88990.42713193",
+      "rate": "90405.25000208",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "LKR": {
-      "rate": "332.59387968",
+      "rate": "332.80160482",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "LRD": {
-      "rate": "163.38553821",
+      "rate": "162.04265868",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "LSL": {
-      "rate": "17.42502328",
+      "rate": "17.48482616",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "LYD": {
-      "rate": "6.49135464",
+      "rate": "6.48893653",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MAD": {
-      "rate": "10.1635499",
+      "rate": "10.19841714",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MDL": {
-      "rate": "18.44124505",
+      "rate": "18.57359311",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MGA": {
-      "rate": "4582.19015746",
+      "rate": "4609.62664347",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MKD": {
-      "rate": "56.76468183",
+      "rate": "57.06107769",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MMK": {
-      "rate": "2099.48122551",
+      "rate": "2099.74849874",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MNT": {
-      "rate": "3615.86135427",
+      "rate": "3619.5850773",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MOP": {
-      "rate": "8.06750239",
+      "rate": "8.06469882",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MRU": {
-      "rate": "40.87753687",
+      "rate": "41.00409116",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MUR": {
-      "rate": "46.39591665",
+      "rate": "46.89401882",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MVR": {
-      "rate": "15.43843317",
+      "rate": "15.41911869",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MWK": {
-      "rate": "1732.89227253",
+      "rate": "1733.15102418",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MXN": {
-      "rate": "19.78041777",
+      "rate": "19.82135465",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MXV": {
-      "rate": "2.20493386",
+      "rate": "2.21993695",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MYR": {
-      "rate": "4.14631003",
+      "rate": "4.1736107",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "MZN": {
-      "rate": "63.87950309",
+      "rate": "63.72037398",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "NAD": {
-      "rate": "17.42502328",
+      "rate": "17.48482616",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "NGN": {
-      "rate": "1376.23757668",
+      "rate": "1374.9913406",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "NIO": {
-      "rate": "36.76880532",
+      "rate": "36.80653501",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "NOK": {
-      "rate": "9.84778203",
+      "rate": "9.94693283",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "NPR": {
-      "rate": "148.46809928",
+      "rate": "147.86405038",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "NZD": {
-      "rate": "1.85056775",
+      "rate": "1.85740261",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "OMR": {
-      "rate": "0.38476987",
+      "rate": "0.38509048",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "PAB": {
       "rate": "1",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "PEN": {
-      "rate": "3.46214102",
+      "rate": "3.46596809",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "PGK": {
-      "rate": "4.51164087",
+      "rate": "4.51729737",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "PHP": {
-      "rate": "64.07578269",
+      "rate": "64.07797649",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "PKR": {
-      "rate": "276.26614973",
+      "rate": "276.34865505",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "PLN": {
-      "rate": "4.11313806",
+      "rate": "4.14200596",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "PYG": {
-      "rate": "6277.96364859",
+      "rate": "6286.183766",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "QAR": {
       "rate": "3.64",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "RON": {
-      "rate": "4.93384237",
+      "rate": "4.95750992",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "RSD": {
-      "rate": "108.55022939",
+      "rate": "109.14081738",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "RUB": {
-      "rate": "82.47176958",
+      "rate": "83.0265593",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "RWF": {
-      "rate": "1476.43021386",
+      "rate": "1478.94225356",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "SAR": {
       "rate": "3.75",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "SBD": {
-      "rate": "8.17372202",
+      "rate": "8.17135887",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "SCR": {
-      "rate": "14.56440164",
+      "rate": "14.34830486",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "SDG": {
-      "rate": "600.11463666",
+      "rate": "600.20209548",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "SEK": {
-      "rate": "10.40100134",
+      "rate": "10.4446501",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "SGD": {
-      "rate": "1.29357327",
+      "rate": "1.29611021",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "SHP": {
-      "rate": "0.76893934",
+      "rate": "0.77368779",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "SLE": {
-      "rate": "23.30902613",
+      "rate": "23.31579505",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "SOS": {
-      "rate": "570.01687195",
+      "rate": "554.08365942",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "SRD": {
-      "rate": "37.50631083",
+      "rate": "37.48359301",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "SSP": {
-      "rate": "6041.1316287",
+      "rate": "6048.05106259",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "STN": {
-      "rate": "22.72394943",
+      "rate": "22.74855577",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "SVC": {
       "rate": "8.75",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "SYP": {
-      "rate": "13017.38806118",
+      "rate": "13002.71181127",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "SZL": {
-      "rate": "17.42502328",
+      "rate": "17.48482616",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "THB": {
-      "rate": "33.87089933",
+      "rate": "33.96879246",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "TJS": {
-      "rate": "9.26737918",
+      "rate": "9.2847094",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "TMT": {
-      "rate": "3.49878906",
+      "rate": "3.50714713",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "TND": {
-      "rate": "3.08896135",
+      "rate": "3.09534758",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "TOP": {
-      "rate": "2.40851454",
+      "rate": "2.46586031",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "TRY": {
-      "rate": "51.09435264",
+      "rate": "51.11967744",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "TTD": {
-      "rate": "6.77363182",
+      "rate": "6.76252553",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "TWD": {
-      "rate": "33.05850457",
+      "rate": "33.08068066",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "TZS": {
-      "rate": "2669.9774896",
+      "rate": "2681.53563344",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "UAH": {
-      "rate": "45.24012418",
+      "rate": "45.28601864",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "UGX": {
-      "rate": "4312.92413251",
+      "rate": "4326.65820724",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "USD": {
       "rate": "1",
       "source": "base",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "UYU": {
-      "rate": "41.28780034",
+      "rate": "41.4482584",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "UZS": {
-      "rate": "12126.4916669",
+      "rate": "12181.51307154",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "VED": {
-      "rate": "937.1553662",
+      "rate": "937.8856294",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "VES": {
-      "rate": "937.1553662",
+      "rate": "937.8856294",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "VND": {
-      "rate": "26091.87667511",
+      "rate": "26105.46421374",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "VUV": {
-      "rate": "122.29937932",
+      "rate": "122.44718164",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "WST": {
-      "rate": "2.84944087",
+      "rate": "2.85383625",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "XAF": {
-      "rate": "604.93017414",
+      "rate": "608.13180073",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "XAG": {
-      "rate": "0.022004758",
+      "rate": "0.022859187",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "XAU": {
-      "rate": "0.0002642944",
+      "rate": "0.0002681383",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "XCD": {
-      "rate": "2.70610753",
+      "rate": "2.70036719",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "XCG": {
-      "rate": "1.80041299",
+      "rate": "1.79517346",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "XDR": {
-      "rate": "0.74742953",
+      "rate": "0.74881134",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "XOF": {
-      "rate": "604.93017414",
+      "rate": "608.13180073",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "XPD": {
-      "rate": "0.0010619227",
+      "rate": "0.0010863651",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "XPF": {
-      "rate": "110.0489386",
+      "rate": "110.63137873",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "XPT": {
-      "rate": "0.0007370225",
+      "rate": "0.0007619066",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "YER": {
-      "rate": "236.5957084",
+      "rate": "236.4906186",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "ZAR": {
-      "rate": "17.42502328",
+      "rate": "17.48482616",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "ZMW": {
-      "rate": "21.48882365",
+      "rate": "21.56476168",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     },
     "ZWG": {
-      "rate": "26.71290904",
+      "rate": "26.64633158",
       "source": "currency-api",
-      "date": "2026-12-10"
+      "date": "2026-12-12"
     }
   }
 }
