@@ -1,13 +1,13 @@
 # Exchange-rate snapshot
 
-Snapshot date: 2026-12-14. Generated at: 2026-12-15T02:22:26Z.
+Snapshot date: 2026-12-14. Generated at: 2026-12-16T02:30:42Z.
 
 ## Sources (in the order they are used)
 
 | Source | Status | Catalogue currencies |
 | --- | --- | --- |
 | currency-api | ok 2026-12-14 | 160 |
-| frankfurter | ok 2026-12-14 | 29 |
+| frankfurter | ok 2026-12-15 | 29 |
 
 ## No rate in any source (17)
 
